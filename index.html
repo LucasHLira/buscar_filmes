@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca de Filmes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .busca {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+
+    input {
+      padding: 10px 16px;
+      width: 300px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #e50914;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #b20710;
+    }
+
+    .filmes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 8px;
+      width: 160px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+    }
+
+    .card-info {
+      padding: 10px;
+    }
+
+    .card-info h3 {
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .card-info span {
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    .mensagem {
+      text-align: center;
+      color: #aaa;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎬 Busca de Filmes</h1>
+
+  <div class="busca">
+    <input type="text" id="input-busca" placeholder="Digite o nome do filme..."/>
+    <button id="btn-buscar">Buscar</button>
+  </div>
+
+  <div id="container-filmes" class="filmes"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
